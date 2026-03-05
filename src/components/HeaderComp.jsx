@@ -69,7 +69,7 @@ const HeaderComp = () => {
     rel="noopener noreferrer"
   >
     <Button className='contact-btn' icon={<MessageOutlined />}>
-      Contactez-moi
+      Contactez-moi sur WhatsApp
     </Button>
   </a>
 </div>

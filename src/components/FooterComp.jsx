@@ -3,7 +3,7 @@ const FooterComp = () => {
     <>
       <footer>
         <p>
-          Concu avec la librairie React JS, par ABIA William S. L., All Right Reserved
+          Conçu avec la librairie React JS, par ABIA William S. L., All Right Reserved
           &copy; 2026
         </p>
       </footer>
