@@ -13,12 +13,12 @@ const AsideComp = () => {
         <div className='section contacts'>
           <div className='contact-item'>
             <EnvironmentOutlined />
-            <span>San Fransisco, USA</span>
+            <span>DOUALA - CAMEROUN</span>
           </div>
           <div className='contact-item'>
             <MailOutlined />
             <span>
-              <a href=''>diam@gmail.com</a>
+              <a href=''>sergewilliams05@gmail.com</a>
             </span>
           </div>
           <div className='contact-item'>
@@ -31,14 +31,11 @@ const AsideComp = () => {
         <div className='section'>
           <h2>Compétences</h2>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores
-            asperiores obcaecati, odio sint aut laudantium saepe laborum tempore
-            soluta numquam deleniti, explicabo sunt eum illo sit voluptas non
-            quaerat molestias.
+            Je possède des compétences solides en conception, développement et maintenance de logiciels, avec une bonne maîtrise des bases de données relationnelles et des outils du Pack Office. Autodidacte et proactif, je fais preuve de leadership, d’une écoute active et d’une grande capacité d’adaptation dans la réalisation de mes projets.
           </p>
           <div className='skills'>
             <div className='skill'>
-              <span>PHP & Laravel</span>
+              <span>PHP </span>
               <div className='full'>
                 <div className='percent first'></div>
               </div>
@@ -50,7 +47,7 @@ const AsideComp = () => {
               </div>
             </div>
             <div className='skill'>
-              <span>HTML, CSS, SCSS</span>
+              <span>HTML, CSS</span>
               <div className='full'>
                 <div className='percent third'></div>
               </div>
@@ -70,7 +67,7 @@ const AsideComp = () => {
           <h2>Témoignages</h2>
           <p>
             <q>
-              Diam est un excellent ingénieur logiciel et il est passionné par
+              William est un excellent ingénieur logiciel et il est passionné par
               ce qu'il fait. Vous pouvez totalement compter sur lui pour
               réaliser vos projets !
             </q>

@@ -192,7 +192,7 @@ aside .contacts .contact-item span {
 }
 
 aside .contacts .contact-item span a {
-  color: #0d6e3e;
+  color: #07552e;
 }
 
 aside .section p {
@@ -224,11 +224,11 @@ aside .section .skills .skill .full .percent {
 }
 
 aside .section .skill .full .first {
-  width: 95%;
+  width: 93%;
 }
 
 aside .section .skill .full .second {
-  width: 90%;
+  width: 85%;
 }
 
 aside .section .skill .full .third {
@@ -236,7 +236,7 @@ aside .section .skill .full .third {
 }
 
 aside .section .skill .full .forth {
-  width: 85%;
+  width: 65%;
 }
 
 aside .section .education-item {
@@ -270,7 +270,7 @@ aside .section .language-item .first {
 }
 
 aside .section .language-item .second {
-  width: 85%;
+  width: 55%;
 }
 
 /* FOOTER */

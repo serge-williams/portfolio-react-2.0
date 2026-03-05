@@ -17,18 +17,18 @@ function App() {
               <article>
                 <h2>A propos de moi</h2>
                 <p>
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus
-                  fugit sunt veniam dolor ducimus eos voluptatem obcaecati est
-                  corrupti praesentium, placeat cum excepturi pariatur?
-                  Reprehenderit quasi fugiat repudiandae illo tempore. At atque
-                  rem provident, fugit inventore accusamus, ex deleniti suscipit
-                  explicabo vitae perspiciatis nobis. Distinctio itaque minus at
-                  possimus cumque quis laboriosam quae iure. Sunt officiis
-                  deserunt harum suscipit consectetur. Fugiat, laboriosam! Ipsa
-                  animi corporis consectetur expedita, alias illum cum debitis
-                  temporibus quidem veritatis tenetur aspernatur reiciendis
-                  praesentium qui nobis. Corrupti aliquid ipsum voluptatem
-                  magnam? Neque tenetur quasi sequi tempore.
+                  Je suis une personne sérieuse, curieuse et déterminée, toujours prête à
+                      apprendre et à relever de nouveaux défis. J’ai à cœur de progresser chaque jour,
+                      tant sur le plan personnel que professionnel. Dynamique et organisé, j’aime
+                      travailler en équipe autant que de manière autonome, avec un sens des
+                      responsabilités bien ancré.
+                      <br /> 
+                    Je m'intéresse particulièrement aux domaines du numérique, du service
+                      client, de la gestion et des technologies, et je suis motivé à contribuer
+                      activement à la réussite des projets auxquels je participe. Mon objectif est
+                      d’intégrer un environnement stimulant, où je pourrai non seulement mettre en
+                      pratique mes compétences, mais aussi continuer à évoluer et à me
+                      perfectionner.
                 </p>
               </article>
             </section>
@@ -43,15 +43,11 @@ function App() {
                 <div className='project-info'>
                   <h3>Site web de gestion de medias sociaux</h3>
                   <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Dicta ducimus laudantium maiores perspiciatis commodi quae
-                    excepturi magni! Veniam eos voluptates eius accusantium
-                    saepe fuga atque ab hic animi, quisquam dicta? Eligendi
-                    temporibus reprehenderit fuga quos nisi beatae et neque
-                    doloribus nulla similique blanditiis labore corrupti non
-                    animi facere obcaecati modi iure, maxime accusamus cumque,
-                    id, consequatur quae aut ducimus! Consequatur.
-                  </p>
+                    POSITION est une application sociale moderne conçue pour connecter les personnes dans un environnement sécurisé, structuré et fiable.
+                    Avec un système d’authentification renforcé (nom complet, lieu et date de naissance, numéro de téléphone avec vérification OTP)<br />  <br />POSITION garantit des profils authentiques et limite les faux comptes. Chaque utilisateur peut créer et personnaliser son profil, avec un processus de vérification qui renforce la crédibilité et la confiance au sein de la communauté. <br /><br />
+                    L’application permet d’envoyer et de recevoir des demandes d’amitié, de gérer facilement ses relations, de bloquer les personnes indésirables et de signaler tout comportement inapproprié. La sécurité et le respect sont au cœur de l’expérience utilisateur. <br /> <br />
+                    POSITION, c’est bien plus qu’un réseau social : c’est une plateforme pensée pour créer des connexions sérieuses, sécurisées et durables.
+                                      </p>
                   <div className='project-link'>
                     <Button className='btn' icon={<LikeOutlined />}>
                       Soutenir mon projet

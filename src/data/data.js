@@ -1,3 +1,5 @@
+
+
 export const projects = [
   {
     id: 1,
@@ -44,31 +46,41 @@ export const projects = [
 export const experience = [
   {
     id: 1,
-    title: "Co-Fondateur & Lead Developer - Startup Hub (2022 - Present)",
+    title: "Conseiller client, INTELCIA CM (Du 13 Aout. 2025 au 23 Déc. 2025)",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet architecto quos earum minus modi blanditiis aperiam officiis, explicabo sint nulla ipsam adipisci excepturi. Nulla, quis. Iusto molestias eligendi optio fugiat! Quam qui laborum culpa sequi saepe commodi dolorum voluptatum sunt dignissimos molestias recusandae corporis facilis, quos maxime voluptates accusamus eveniet, non illo atque! Minima laudantium exercitationem deserunt maiores optio nam?",
-  },
+      "J’ai eupour mission principale d’accompagner les clients dans l’installation et le dépannage de la fibre optique. J’assurais également un support technique pour résoudre les problèmes de connexion et guider les clients dans l’utilisation de leurs équipements. Je gérais les appels liés aux abonnements, aux pannes ou aux factures, proposais des offres adaptées aux besoins des clients, et traitais les réclamations avec professionnalisme afin de garantir leur satisfaction"
+      },
   {
     id: 2,
-    title: "Ingenieur Logiciel - Google (2019 - 2022)",
+    title: "Stage académique ENEO CAMEROUN,DOUALA (de sept. 2024 à oct. 2024)",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet architecto quos earum minus modi blanditiis aperiam officiis, explicabo sint nulla ipsam adipisci excepturi. Nulla, quis. Iusto molestias eligendi optio fugiat! Quam qui laborum culpa sequi saepe commodi dolorum voluptatum sunt dignissimos molestias recusandae corporis facilis, quos maxime voluptates accusamus eveniet, non illo atque! Minima laudantium exercitationem deserunt maiores optio nam?",
+    "Développement et maintenance d'applications logicielles conformément aux spécifications techniques. Conception d'interfaces utilisateur ergonomiques et responsives pour améliorer l'expérience utilisateur. Participation à la gestion et l'intégration des bases de données relationnelles et non relationnelles. Étude de Frameworks modernes pour le développement d'applications web et mobiles"
   },
   {
     id: 3,
-    title: "Ingenieur Logiciel - eBay (2018 - 2019)",
+    title: "Freelances et Services de maintenance matériel et logiciels (A mes heurs libres)",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet architecto quos earum minus modi blanditiis aperiam officiis, explicabo sint nulla ipsam adipisci excepturi. Nulla, quis. Iusto molestias eligendi optio fugiat! Quam qui laborum culpa sequi saepe commodi dolorum voluptatum sunt dignissimos molestias recusandae corporis facilis, quos maxime voluptates accusamus eveniet, non illo atque! Minima laudantium exercitationem deserunt maiores optio nam?",
-  },
+    "En tant que freelance, j’ai assuré l’installation, la configuration et la maintenance des équipements informatiques (ordinateurs, imprimantes, périphériques). J’intervenais également sur les problèmes logiciels tels que l’installation de systèmes d’exploitation, la suppression de virus, l’optimisation des performances et la récupération de données. J’accompagnais les clients dans l’utilisation de leurs outils numériques et leur apportais des solutions adaptées à leurs besoins, tout en garantissant un service rapide, fiable et orienté satisfaction client."
+  }
 ];
 
 export const educations = [
   {
-    title: "MSc Informatique",
-    name: "Collège universitaire de Londres (2017-2018)",
+    title: "Formation en GENIE LOGICIEL",
+    name: "IUEs/INSAM DOUALA (2023 - 2025)",
   },
   {
-    title: "B.Sc. Informatique",
-    name: "Université de Bristol (2013-2017)",
+    title: "Baccalaureat A4 EPS",
+    name: "LYCEE D'AKWA (2022 - 2023)",
   },
+   {
+    title: "Probatoire A4 ESP",
+    name: "LYCEE DE DIBOMBARI (2020 - 2021)",
+  },
+   {
+    title: "BEPC",
+    name: "LYCEE DE DIBOMBARI (2017 - 2018)",
+  },
+   
 ];
+
